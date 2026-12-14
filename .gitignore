@@ -1,0 +1,43 @@
+# Unity generated state
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+ProjectSettings/Packages/
+[Mm]emoryCaptures/
+.upm/
+.gradle/
+__pycache__/
+*.py[cod]
+ExportedProject/
+
+# IDE and generated project files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+
+# Build products and crash reports
+*.apk
+*.aab
+*.unitypackage
+*.symbols.zip
+*.stacktrace.json
+sysinfo.txt
+crashlytics-build.properties
+
+# Never publish local signing material
+*.keystore
+*.jks
